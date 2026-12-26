@@ -1,6 +1,6 @@
 # Alejandro Charles Gonzalez
 
-**Software Engineer · Computer Science Graduate**
+**Software Engineer | Computer Science and Technology Graduate**
 
 Tecnológico de Monterrey | Mexico
 
@@ -8,11 +8,11 @@ Tecnológico de Monterrey | Mexico
 
 ## About me
 
-Computer Science and Technology graduate from Tecnológico de Monterrey with experience in software development, enterprise architecture, applied AI, and data analytics.
+I'm a Computer Science and Technology graduate from Tecnológico de Monterrey with experience in software engineering, enterprise architecture, and technology research.
 
-Interested in building reliable software systems, backend services, and technology-driven solutions to real-world problems.
+I enjoy solving complex problems, designing reliable software, and turning ideas into practical solutions. My academic and professional experience spans different areas of computer science, and I'm interested in continuing to grow as a software engineer.
 
-Currently open to Software Engineering opportunities.
+Open to Software Engineering opportunities.
 
 ## Professional experience
 
