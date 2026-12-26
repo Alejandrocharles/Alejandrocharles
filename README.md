@@ -55,8 +55,10 @@ International Academic Exchange — Madrid, Spain
 | Project | Description | Technologies |
 | --- | --- | --- |
 | [SAP Supply Chain Platform](https://github.com/Alejandrocharles/sap-supply-chain-platform) | Collaborative full-stack enterprise application developed as an academic project with SAP. | React, Node.js, Express, SAP HANA |
-| [Explora Papalote](https://github.com/Alejandrocharles/Explora-papalote) | Mobile application developed for Papalote Museo del Niño. | Swift, Python, Flask, Supabase |
+| [Explora Papalote](https://github.com/Alejandrocharles/Explora-papalote) | Mobile application developed for Papalote Museo del Niño. | Swift, Python, Supabase |
 | [AI Financial Assistant](https://github.com/Alejandrocharles/Banorte-Financial-Assistant--CSS-) | AI-powered financial assistant developed during HackMTY 2023. | OpenAI API |
+| [Phoenix — Warehouse Automation](https://github.com/Alejandrocharles/Phoenix) | Multi-agent warehouse simulation developed for an academic challenge with Elettric 80 Group. | Python, Mesa, A*, FastAPI, Unity |
+| [StudySphere](https://github.com/Alejandrocharles/RetoStudySphere) | Educational platform combining class management, gamification and AI-assisted learning. | React, Express, PostgreSQL, OpenAI, Unity |
 | [Compiler Design](https://github.com/Alejandrocharles/Compiladores) | Academic project focused on compiler development. | Compiler design |
 
 ## Contact
