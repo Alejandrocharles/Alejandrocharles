@@ -1,80 +1,64 @@
-# <h1 align="center">Hello, I'm Alejandro Charles Gonzalez 👋</h1>
+# Alejandro Charles Gonzalez
 
-<h3 align="left">
-  <ul>
-    <li>🎓 Eighth Semester Student of Bachelor of Computer Science (BCS) at Tecnológico de Monterrey (ITESM), Monterrey, Mexico.ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤGraduation Date: August 2022 – December 2026ㅤㅤ GPA 92/100</li>
-    <li>💻 I am keen on learning new concepts about software programming, as well as applying my knowledge to solve challenges and problems that may arise. I am passionate about understanding how programming works and everything related to technology.</li>
-    <li>🌐 Languages: Spanish | English</li>
-  </ul>
-</h3>
+**Software Engineer · Computer Science Graduate**
 
-## 🌱 Past, Current and Upcoming courses related:
+Tecnológico de Monterrey | Mexico
 
-### Software
-  - Development and implementation of software systems **(Full Stack Development with React, Database and API)**
-  - Software construction and decision making. **(Full Stack Development with API)**
-  - Modeling multi-agent systems with computer graphics. **(Python, Mesa, A*Search Algorithm, FastApi, Unity)**
-  - Integration of computer security in networks and software systems. **(iOS development)**
+[LinkedIn](https://www.linkedin.com/in/alejandro-charles/) · [GitHub repositories](https://github.com/Alejandrocharles?tab=repositories)
 
-### C++
-  - Analysis and design of advanced algorithms. **(C++)**
-  - Object - Oriented Programming. **(C++)**
-  - Programming fundamental data structures and algorithms. **(C++)**
-  - Object-oriented Computational Thinking. **(C++)**
+## About me
 
-### Python
-  - Computational Thinking for Engineering. **(Python)**
-  - Mathematics and Data Science for Decision Making. **(Python)**
-  - Implementation of computational methods. **(Python)**
+Computer Science and Technology graduate from Tecnológico de Monterrey with experience in software development, enterprise architecture, applied AI, and data analytics.
 
-### Assembly and Theory
-  - Modeling of minimal systems and computational architectures. **(Assembly)**
-  - Software systems planning **(Theory)**
-  - Software requirements analysis. **(Theory)**
-  - Interconnection of devices. **(Theory)**
-    
-### SQL
-  - Implementation of internet of things. **(Arduino - SQL)**
- 
-### R
-  - Computional Biology Analysis. **(R)**
-  - Statistic Analysis. **(R)**
-  
-### Matlab
-  - Computational Modeling of Motion. **(Matlab)**
-  - Computational Modeling Applying Conservation Laws. **(Matlab)**  
-  - Computational Modeling of Electrical Systems. **(Matlab)**
-  - Computational Modeling of Electromagnetic Systems. **(Matlab)**
-  - Modeling of Engeineering with Computational Mathematics. **(Matlab)**
+Interested in building reliable software systems, backend services, and technology-driven solutions to real-world problems.
 
-<h2 align="center">About Me</h2>
+Currently open to Software Engineering opportunities.
 
-- 🔗 Connect with me on: **[LinkedIn](https://www.linkedin.com/in/alejandro-charles/)**
-  
-- 👨‍💻 You can find my projects here: **[Repositories](https://github.com/Alejandrocharles?tab=repositories).**
-  
-- 📫 Reach out to me at **[alejandrocharles2004@gmail.com](mailto:alejandrocharles2004@gmail.com).**
+## Professional experience
 
-<h2 align="center">Resume</h2>
+- **Schneider Electric** — Digital Enterprise Architecture Intern
+- **Tecnológico de Monterrey** — Research Intern, Marketing Analytics Lab
 
-- View my resume here: **[RESUME_ALEJANDRO CHARLES](https://drive.google.com/file/d/18m7OukJobMqijKnosnbY6AQF0R3amuCR/view?usp=sharing).**
+## Education
 
-- Transcript of grades here: **[TRANSCRIPT ALEJANDRO CHARLES](https://drive.google.com/file/d/107cT5nAsrnDw_7y-Kliygjgg_phpAmkl/view?usp=sharing).**
+**Tecnológico de Monterrey**  
+B.S. in Computer Science and Technology  
+2022–2026 | GPA: 91.82/100
 
-- View my GPA here: **[GPA ALEJANDRO CHARLES](https://drive.google.com/file/d/1O00ZXbJgj50e_qMLi7PGbvo3xpjEl-H5/view?usp=sharing).**
-  
-<h2 align="center">Languages and Tools</h2>
-<p align="center">
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40" />
-  </a>
-    <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40" />
-  </a>
-  <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="Matlab" width="40" height="40" />
-  </a>
-    <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40" />
-  </a>
-</p>
+**Universidad Alfonso X el Sabio**  
+International Academic Exchange — Madrid, Spain
+
+## Technical skills
+
+**Programming languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat&logo=swift&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-475569?style=flat)
+
+**Frameworks & technologies**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-404040?style=flat&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Flask](https://img.shields.io/badge/Flask-404040?style=flat&logo=flask&logoColor=white)
+![SAP HANA](https://img.shields.io/badge/SAP_HANA-0070F2?style=flat&logo=sap&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-247A55?style=flat&logo=supabase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+## Featured projects
+
+| Project | Description | Technologies |
+| --- | --- | --- |
+| [SAP Supply Chain Platform](https://github.com/Alejandrocharles/sap-supply-chain-platform) | Collaborative full-stack enterprise application developed as an academic project with SAP. | React, Node.js, Express, SAP HANA |
+| [Explora Papalote](https://github.com/Alejandrocharles/Explora-papalote) | Mobile application developed for Papalote Museo del Niño. | Swift, Python, Flask, Supabase |
+| [AI Financial Assistant](https://github.com/Alejandrocharles/Banorte-Financial-Assistant--CSS-) | AI-powered financial assistant developed during HackMTY 2023. | OpenAI API |
+| [Compiler Design](https://github.com/Alejandrocharles/Compiladores) | Academic project focused on compiler development. | Compiler design |
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/alejandro-charles/) · [GitHub](https://github.com/Alejandrocharles)
