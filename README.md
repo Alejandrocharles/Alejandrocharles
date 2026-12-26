@@ -16,17 +16,17 @@ Open to Software Engineering opportunities.
 
 ## Professional experience
 
-- **Schneider Electric** — Digital Enterprise Architecture Intern
-- **Tecnológico de Monterrey** — Research Intern, Marketing Analytics Lab
+- **Schneider Electric** — Digital Enterprise Architecture Intern (Feb 2026 – Present)
+- **Tecnológico de Monterrey** — Research Intern, Marketing Analytics Lab (Aug 2025 – Dec 2026)
 
 ## Education
 
 **Tecnológico de Monterrey**  
 B.S. in Computer Science and Technology  
-2022–2026 | GPA: 91.82/100
+Aug 2022 – Dec 2026 | GPA: 91.82/100
 
 **Universidad Alfonso X el Sabio**  
-International Academic Exchange — Madrid, Spain
+International Academic Exchange — Madrid, Spain (Sep 2025 – Feb 2026)
 
 ## Technical skills
 
