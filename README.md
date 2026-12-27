@@ -55,14 +55,26 @@ Sep 2025 – Feb 2026
 
 ## Technical skills
 
-| Area | Technologies |
+| Area | Skills and technologies |
 | --- | --- |
 | **Programming languages** | Python, C++, JavaScript, Swift, SQL, R, MATLAB, Assembly |
-| **Frameworks and libraries** | React, Node.js, Express, FastAPI, Flask, SAP UI5, Mesa, NumPy, PLY |
-| **Databases** | PostgreSQL, MySQL, SAP HANA, Supabase |
-| **Cloud and DevOps** | Git, GitHub Actions, Linux, Vercel, Railway, Google Cloud, AWS, Azure |
-| **Engineering practices** | REST APIs, unit testing, code review, Agile/Scrum, continuous integration |
-| **Networking and security** | Cisco Packet Tracer, GNS3, Wireshark, Nmap |
+| **Computer science fundamentals** | Data structures, algorithms, object-oriented programming, computer architecture, compilers, distributed systems |
+| **Software development** | React, Node.js, Express, FastAPI, Flask, SAP UI5, REST API development |
+| **Databases** | PostgreSQL, MySQL, SAP HANA, Supabase, relational data modeling, SQL |
+| **Software engineering practices** | Problem decomposition, debugging, unit testing, code review, technical documentation, Agile/Scrum |
+| **Cloud and DevOps** | Git, GitHub Actions, continuous integration, Linux, Vercel, Railway; familiarity with AWS, Azure and Google Cloud |
+| **AI, automation and data analysis** | OpenAI API, LLM integration, prompt engineering, Power Automate, NumPy, Excel, statistical analysis |
+| **Networking and security** | Networking fundamentals, authentication, JWT, bcrypt, Cisco Packet Tracer, GNS3, Wireshark, Nmap |
+| **Additional tools and libraries** | ServiceNow, Jira, Mesa, Unity, PLY |
+
+## Soft skills
+
+- **Problem-solving and analytical thinking** — Breaking down complex technical problems and evaluating practical solutions.
+- **Teamwork and collaboration** — Working in multidisciplinary teams on software projects and enterprise initiatives.
+- **Communication** — Presenting technical progress, documenting decisions, and incorporating feedback from stakeholders.
+- **Adaptability and continuous learning** — Learning new technologies and adapting to different teams and academic environments, including an international exchange.
+- **Attention to detail** — Reviewing implementations, testing functionality, and validating data and technical documentation.
+- **Time management and accountability** — Managing project deliverables, sprint commitments, and recurring professional responsibilities.
 
 **Spoken languages:** Spanish (native), English (fluent).
 
