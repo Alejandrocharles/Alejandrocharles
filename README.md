@@ -1,66 +1,73 @@
-# Alejandro Charles Gonzalez
+<h1 align="center">Alejandro Charles Gonzalez</h1>
+<p align="center"><strong>Software Engineer | B.S. in Computer Science and Technology</strong><br>
+Tecnológico de Monterrey · Mexico</p>
 
-**Software Engineer | Computer Science and Technology Graduate**
+<p align="center">
+  <a href="https://drive.google.com/file/d/18m7OukJobMqijKnosnbY6AQF0R3amuCR/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-PDF-334155?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Resume (PDF)"></a>
+  <a href="https://www.linkedin.com/in/alejandro-charles/"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/Alejandrocharles?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-24292F?style=flat-square&logo=github&logoColor=white" alt="GitHub repositories"></a>
+</p>
 
-Tecnológico de Monterrey | Mexico
+## About
 
-[LinkedIn](https://www.linkedin.com/in/alejandro-charles/) · [GitHub repositories](https://github.com/Alejandrocharles?tab=repositories)
+I'm a software engineer and recent Computer Science and Technology graduate from Tecnológico de Monterrey. My experience includes enterprise architecture at Schneider Electric, technology research, and collaborative software projects for academic and industry partners.
 
-## About me
+I enjoy solving technical problems, understanding how systems work, and building software that addresses real needs.
 
-I'm a Computer Science and Technology graduate from Tecnológico de Monterrey with experience in software engineering, enterprise architecture, and technology research.
+I'm currently open to full-time software engineering opportunities.
 
-I enjoy solving complex problems, designing reliable software, and turning ideas into practical solutions. My academic and professional experience spans different areas of computer science, and I'm interested in continuing to grow as a software engineer.
+## Selected projects
 
-Open to Software Engineering opportunities.
+| Project | My contributions | Technologies |
+| --- | --- | --- |
+| [**Phoenix — Multi-Agent Warehouse Simulation**](https://github.com/Alejandrocharles/Phoenix) | Implemented A* pathfinding and collision avoidance for 15 simulated LGVs, modeled warehouse agents, and tested routing logic in an academic project with Elettric 80 Group. | Python, Mesa, FastAPI, Unity |
+| [**SpiderSystem — Supply Chain Platform**](https://github.com/Alejandrocharles/sap-supply-chain-platform) | Built inventory, purchasing, and alert screens and integrated an Express REST API with SAP HANA in a six-person academic project with SAP University Alliances. | React, SAP UI5, Node.js, Express, SQL, SAP HANA |
+| [**Explora Papalote — iOS App**](https://github.com/Alejandrocharles/Explora-papalote) | Developed iOS screens and QR-based digital passport features and integrated a backend for personalized museum tours with a team of five. | Swift, Python, Flask, Supabase |
+| [**Banorte Financial Assistant**](https://github.com/Alejandrocharles/Banorte-Financial-Assistant--CSS-) | Integrated the OpenAI API into a team-built financial assistant prototype. Honorable Mention at HackMTY 2023. | OpenAI API |
+| [**StudySphere**](https://github.com/Alejandrocharles/RetoStudySphere) | Collaborated on an educational platform with class management, quizzes, gamification, and AI-assisted learning. | React, Express, PostgreSQL, OpenAI, Unity |
 
-## Professional experience
+[Explore all repositories →](https://github.com/Alejandrocharles?tab=repositories)
 
-- **Schneider Electric** — Digital Enterprise Architecture Intern (Feb 2026 – Present)
-- **Tecnológico de Monterrey** — Research Intern, Marketing Analytics Lab (Aug 2025 – Dec 2026)
+## Experience
+
+**Schneider Electric** · Digital Enterprise Architecture Intern  
+*Feb 2026 – Present*
+
+- Automated the routing of approximately 30 application requests per day across 19 capability domains using ServiceNow and Power Automate.
+- Designed a weekly reporting workflow that converts operational data into KPI dashboards using LLMs and Excel.
+- Contribute to enterprise architecture documentation, technology feasibility research, and internal workflow automation.
+
+**Tecnológico de Monterrey — Marketing Analytics Lab** · Research Intern  
+*Aug 2025 – Dec 2026*
+
+- Automated the analysis of approximately 400 brand mentions per week, replacing manual review and supporting digital brand health reporting.
 
 ## Education
 
 **Tecnológico de Monterrey**  
-B.S. in Computer Science and Technology  
-Aug 2022 – Dec 2026 | GPA: 91.82/100
+B.S. in Computer Science and Technology · Aug 2022 – Dec 2026  
+GPA: 91.82/100
 
-**Universidad Alfonso X el Sabio**  
-International Academic Exchange — Madrid, Spain (Sep 2025 – Feb 2026)
+**Universidad Alfonso X el Sabio** · Madrid, Spain  
+International Exchange in Computer Science · Sep 2025 – Feb 2026
 
 ## Technical skills
 
-**Programming languages**
+| Area | Technologies and concepts |
+| --- | --- |
+| Programming | Python, C++, JavaScript, Swift, SQL, R, MATLAB, Assembly |
+| Software development | React, Node.js, Express, FastAPI, Flask, SAP UI5 |
+| Databases | PostgreSQL, MySQL, SAP HANA, Supabase |
+| Cloud and DevOps | Git, GitHub Actions, Linux, Vercel, Railway; coursework and experience with AWS, Azure and Google Cloud |
+| Computer science | Data structures, algorithms, object-oriented programming, compilers, distributed systems, networks |
+| Engineering practices | REST APIs, unit testing, code review, Agile/Scrum, CI |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat&logo=swift&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-475569?style=flat)
+**Languages:** Spanish (native), English (fluent).
 
-**Frameworks & technologies**
+## Recognition
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-404040?style=flat&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Flask](https://img.shields.io/badge/Flask-404040?style=flat&logo=flask&logoColor=white)
-![SAP HANA](https://img.shields.io/badge/SAP_HANA-0070F2?style=flat&logo=sap&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-247A55?style=flat&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+**HackMTY 2023 — Honorable Mention** · Team project developed for the Banorte challenge.
 
-## Featured projects
+---
 
-| Project | Description | Technologies |
-| --- | --- | --- |
-| [SAP Supply Chain Platform](https://github.com/Alejandrocharles/sap-supply-chain-platform) | Collaborative full-stack enterprise application developed as an academic project with SAP. | React, Node.js, Express, SAP HANA |
-| [Explora Papalote](https://github.com/Alejandrocharles/Explora-papalote) | Mobile application developed for Papalote Museo del Niño. | Swift, Python, Supabase |
-| [AI Financial Assistant](https://github.com/Alejandrocharles/Banorte-Financial-Assistant--CSS-) | AI-powered financial assistant developed during HackMTY 2023. | OpenAI API |
-| [Phoenix — Warehouse Automation](https://github.com/Alejandrocharles/Phoenix) | Multi-agent warehouse simulation developed for an academic challenge with Elettric 80 Group. | Python, Mesa, A*, FastAPI, Unity |
-| [StudySphere](https://github.com/Alejandrocharles/RetoStudySphere) | Educational platform combining class management, gamification and AI-assisted learning. | React, Express, PostgreSQL, OpenAI, Unity |
-| [Compiler Design](https://github.com/Alejandrocharles/Compiladores) | Academic project focused on compiler development. | Compiler design |
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/alejandro-charles/) · [GitHub](https://github.com/Alejandrocharles)
+[View my resume](https://drive.google.com/file/d/18m7OukJobMqijKnosnbY6AQF0R3amuCR/view?usp=sharing) · [Connect on LinkedIn](https://www.linkedin.com/in/alejandro-charles/)
