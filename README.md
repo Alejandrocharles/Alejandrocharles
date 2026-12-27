@@ -84,11 +84,6 @@ Sep 2025 – Feb 2026
 - **SpiderSystem — SAP University Alliances:** Full-stack supply chain management platform.
 - **Explora Papalote — Papalote Museo del Niño:** iOS application for interactive museum visits.
 
-## Recognition
-
-**HackMTY 2023 — Honorable Mention**  
-Collaborated on a financial assistant prototype for the Banorte challenge, integrating the OpenAI API.
-
 ---
 
 ## Documents and contact
