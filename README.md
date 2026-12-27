@@ -12,9 +12,9 @@
 
 ## About me
 
-I'm a recent Computer Science and Technology graduate from Tecnológico de Monterrey and currently a Digital Enterprise Architecture Intern at Schneider Electric. My academic and professional experience spans software development, computer science, research, and enterprise technology.
+I'm a Software Engineer and recent Computer Science and Technology graduate from Tecnológico de Monterrey, currently working as a Digital Enterprise Architecture Intern at Schneider Electric. My experience includes software development, enterprise technology, research, and workflow automation.
 
-I enjoy solving problems, learning how systems work, and applying engineering principles to build practical software solutions. I'm open to full-time software engineering opportunities.
+I enjoy solving technical problems, understanding how systems work, and building practical software solutions with others. I'm open to full-time software engineering opportunities and eager to keep learning across different technologies and engineering domains.
 
 ## Education
 
@@ -37,7 +37,7 @@ Sep 2025 – Feb 2026
 | **Intelligent systems and simulation** | Multi-Agent Systems with Computer Graphics, Computational Methods |
 | **Mathematics and data analysis** | Statistical Analysis, Computational Biology, Computational Mathematics, Differential Equations |
 
-[View my official academic transcript (PDF)](https://drive.google.com/file/d/107cT5nAsrnDw_7y-Kliygjgg_phpAmkl/view?usp=sharing)
+[View my academic transcript (PDF)](https://drive.google.com/file/d/107cT5nAsrnDw_7y-Kliygjgg_phpAmkl/view?usp=sharing)
 
 ## Professional experience
 
@@ -46,7 +46,7 @@ Sep 2025 – Feb 2026
 
 - Automated the routing of approximately 30 application requests per day across 19 capability domains using ServiceNow and Power Automate.
 - Designed weekly LLM-assisted reporting workflows to transform operational data into Excel KPI dashboards.
-- Contribute to enterprise architecture documentation, technology feasibility research, and internal workflow automation.
+- Contribute to enterprise architecture documentation, technical feasibility research, and internal workflow automation.
 
 **Tecnológico de Monterrey — Marketing Analytics Lab** — Research Intern  
 *Aug 2025 – Dec 2026*
@@ -57,37 +57,40 @@ Sep 2025 – Feb 2026
 
 | Area | Skills and technologies |
 | --- | --- |
-| **Programming languages** | Python, C++, JavaScript, Swift, SQL, R, MATLAB, Assembly |
-| **Computer science fundamentals** | Data structures, algorithms, object-oriented programming, computer architecture, compilers, distributed systems |
-| **Software development** | React, Node.js, Express, FastAPI, Flask, SAP UI5, REST API development |
-| **Databases** | PostgreSQL, MySQL, SAP HANA, Supabase, relational data modeling, SQL |
-| **Software engineering practices** | Problem decomposition, debugging, unit testing, code review, technical documentation, Agile/Scrum |
+| **Languages** | Python, C++, JavaScript, Swift, SQL, R, MATLAB, Assembly |
+| **CS fundamentals** | Data structures, algorithms, object-oriented programming, computer architecture, compilers, distributed systems |
+| **Software development** | React, Node.js, Express, FastAPI, Flask, SAP UI5, REST APIs |
+| **Databases** | PostgreSQL, MySQL, SAP HANA, Supabase, relational data modeling |
+| **Engineering practices** | Debugging, unit testing, code review, technical documentation, Agile/Scrum |
 | **Cloud and DevOps** | Git, GitHub Actions, continuous integration, Linux, Vercel, Railway; familiarity with AWS, Azure and Google Cloud |
-| **AI, automation and data analysis** | OpenAI API, LLM integration, prompt engineering, Power Automate, NumPy, Excel, statistical analysis |
+| **AI, automation and data** | OpenAI API, LLM integration, prompt engineering, Power Automate, NumPy, Excel, statistical analysis |
 | **Networking and security** | Networking fundamentals, authentication, JWT, bcrypt, Cisco Packet Tracer, GNS3, Wireshark, Nmap |
-| **Additional tools and libraries** | ServiceNow, Jira, Mesa, Unity, PLY |
+| **Additional tools** | ServiceNow, Jira, Mesa, Unity, PLY |
 
-## Soft skills
+## Professional skills
 
-- **Problem-solving and analytical thinking** — Breaking down complex technical problems and evaluating practical solutions.
-- **Teamwork and collaboration** — Working in multidisciplinary teams on software projects and enterprise initiatives.
-- **Communication** — Presenting technical progress, documenting decisions, and incorporating feedback from stakeholders.
-- **Adaptability and continuous learning** — Learning new technologies and adapting to different teams and academic environments, including an international exchange.
-- **Attention to detail** — Reviewing implementations, testing functionality, and validating data and technical documentation.
-- **Time management and accountability** — Managing project deliverables, sprint commitments, and recurring professional responsibilities.
+- **Analytical thinking and problem-solving:** Breaking down technical problems, evaluating alternatives, and testing solutions.
+- **Collaboration and communication:** Working in multidisciplinary teams, presenting progress in sprint reviews, and incorporating stakeholder feedback.
+- **Adaptability and continuous learning:** Learning new technologies and working in different academic and professional environments, including an international exchange.
+- **Ownership and attention to detail:** Managing deliverables, reviewing implementations, and maintaining reliable technical documentation.
 
-**Spoken languages:** Spanish (native), English (fluent).
+**Languages:** Spanish (native) · English (fluent)
 
-## Selected academic projects
+## Selected projects and coursework
 
-- **Phoenix — Elettric 80 Group:** Multi-agent warehouse simulation and LGV pathfinding.
-- **SpiderSystem — SAP University Alliances:** Full-stack supply chain management platform.
-- **Explora Papalote — Papalote Museo del Niño:** iOS application for interactive museum visits.
+A selection of collaborative university projects and computer science exercises. Each repository includes its project context, technologies, and documentation.
+
+| Project | Overview | Technologies |
+| --- | --- | --- |
+| [**SpiderSystem — SAP University Alliances**](https://github.com/Alejandrocharles/sap-supply-chain-platform) | Team-built supply chain platform for inventory and purchasing workflows. | React, Express, SAP HANA |
+| [**Phoenix — Elettric 80 Group**](https://github.com/Alejandrocharles/phoenix-warehouse-simulation) | Multi-agent warehouse simulation with vehicle routing and pathfinding. | Python, Mesa, FastAPI, Unity |
+| [**Explora Papalote**](https://github.com/Alejandrocharles/explora-papalote-ios) | Interactive museum experience prototype with QR activities and personalized tours. | Swift, Python, Supabase |
+| [**StudySphere**](https://github.com/Alejandrocharles/studysphere-learning-platform) | Collaborative learning platform prototype with classroom management and AI-assisted tutoring. | React, Express, PostgreSQL |
+| [**Fundamental Data Structures**](https://github.com/Alejandrocharles/python-data-structures) | Implementations of stacks, queues, and hash tables with demonstration test cases. | Python |
+| [**Network Optimization**](https://github.com/Alejandrocharles/cpp-network-optimization) | Advanced algorithms coursework on spanning trees, route planning, and maximum flow. | C++, graph algorithms |
+
+[**Browse all my public repositories →**](https://github.com/Alejandrocharles?tab=repositories)
 
 ---
 
-## Documents and contact
-
-- [Resume (PDF)](https://drive.google.com/file/d/18m7OukJobMqijKnosnbY6AQF0R3amuCR/view?usp=sharing)
-- [Academic transcript (PDF)](https://drive.google.com/file/d/107cT5nAsrnDw_7y-Kliygjgg_phpAmkl/view?usp=sharing)
-- [LinkedIn](https://www.linkedin.com/in/alejandro-charles/)
+**Connect:** [LinkedIn](https://www.linkedin.com/in/alejandro-charles/) · [Resume (PDF)](https://drive.google.com/file/d/18m7OukJobMqijKnosnbY6AQF0R3amuCR/view?usp=sharing)
